@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Portal Game</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { background: #111; display: flex; flex-direction: column; align-items: center; justify-content: center; height: 100vh; }
+    canvas { border: 2px solid #333; display: block; }
+    p { color: #666; font: 13px monospace; margin-top: 10px; }
+  </style>
+</head>
+<body>
+  <canvas id="game" width="800" height="500"></canvas>
+  <p>Arrow keys or WASD to move — walk into a portal to change stage</p>
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>
